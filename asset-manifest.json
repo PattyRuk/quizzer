@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/quizzer/static/css/main.8971edc2.css",
+    "main.js": "/quizzer/static/js/main.e4250809.js",
+    "static/media/purplegif3.gif": "/quizzer/static/media/purplegif3.6f75e2e5708e6d312ef1.gif",
+    "index.html": "/quizzer/index.html",
+    "main.8971edc2.css.map": "/quizzer/static/css/main.8971edc2.css.map",
+    "main.e4250809.js.map": "/quizzer/static/js/main.e4250809.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8971edc2.css",
+    "static/js/main.e4250809.js"
+  ]
+}

@@ -1,0 +1,114 @@
+@charset "UTF-8";
+@import './reset.css';
+
+:root {
+    --primary-text-color: #fff;
+    --secondary-text-color: #94a3b8;
+    --background-color: #1c1c4c;
+    --background-color2: #130339;
+    --background-text: rgba(15, 23, 42, 0.6);
+    --app-color1: #497eba;
+    --app-color2: #007bff;
+    --hover-color: #1996d4;
+    --primary-color: #6366f1;
+    --success: #22c55e;
+    --error: #ef4444;
+    --bg: #0f172a;
+    --bg2: #434a53;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../media/purplegif3.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: var(--primary-text-color);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    color: var(--primary-color);
+    font-size: 4.5rem;
+    font-weight: 1000;
+}
+
+.question-display {
+    color: var(--hover-color);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.quiz-container {
+    background: var(--background-color);
+    border: 1px solid var(--background-color);
+    padding: 2.2rem;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    width: 500px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+
+.quiz-button, .restart-btn {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    
+}
+
+.restart-btn {
+    border: 1px solid var(--background-color);
+    background-color: var(--success);
+    color: var(--primary-text-color);
+}
+
+.quiz-button {
+    border: 1px solid var(--background-color);
+    background-color: var(--primary-color);
+}
+
+.quiz-button:hover {
+    border: 2px solid var(--app-color2);
+    color: var(--primary-text-color);
+}
+
+.restart-btn:hover {
+    border: 1px solid var(--primary-text-color);
+    font-weight: 600;
+}
+.next-btn {
+    background-color: var(--app-color2);
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Feedback */
+.feedback-display {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.feedback-correct {
+    background-color: var(--success);
+    color: var(--primary-text-color);
+}
+
+.feedback-wrong {
+    background-color: var(--error);
+    color: var(--primary-text-color);
+}
